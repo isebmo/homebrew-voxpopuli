@@ -17,5 +17,5 @@ labels: bug
 
 ## Environment / Environnement
 
-<!-- VoxPopuli › Settings › About › Report a Problem prefills this section.
+<!-- VoxPopuli › Send Feedback (sidebar) prefills this section.
      The diagnostic report can be attached here after you have read it: this issue is public. -->
