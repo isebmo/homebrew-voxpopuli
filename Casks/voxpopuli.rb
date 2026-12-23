@@ -1,6 +1,6 @@
 cask "voxpopuli" do
-  version "0.11.1"
-  sha256 "f64cd1cd1ced79e7083f81ac28ee7da6bad74d111340676a7e78d3cf5e77101a"
+  version "0.12.0"
+  sha256 "5153a463c9d9c80f14723b1b1ec77ea81886ee4de58dfc751db575292575a7b4"
 
   url "https://dl.tfada.fr/voxpopuli/homebrew/VoxPopuli-#{version}.dmg"
   name "VoxPopuli"
